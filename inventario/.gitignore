@@ -1,0 +1,8 @@
+# Archivos de compilación
+*.o
+*.exe
+*.out
+*.obj
+
+# Directorios de build
+/build/
